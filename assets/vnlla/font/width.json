@@ -1,0 +1,12 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "\uE010": 6,
+        "\uE011": 4,
+        "\uE012": 2
+      }
+    }
+  ]
+}
